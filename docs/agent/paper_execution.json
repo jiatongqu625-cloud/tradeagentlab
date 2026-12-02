@@ -13,7 +13,7 @@
     {
       "ticker": "NVDA",
       "proposed_weight": 0.25,
-      "executed_weight": 0.16741294941152754,
+      "executed_weight": 0.16741296426701618,
       "status": "accepted",
       "gate_reason": "VOL_TARGET: vol_est=10.43%, target=12.00% → raw_scale=1.15, scale=1.00 (CLIPPED) | VOL_CAP_SCALE: vol20D=29.87% > 20.00% → factor=0.67"
     },
@@ -32,6 +32,6 @@
       "gate_reason": "VOL_TARGET: vol_est=10.43%, target=12.00% → raw_scale=1.15, scale=1.00 (CLIPPED)"
     }
   ],
-  "cash_weight": 0.08258705058847249,
-  "gross_exposure": 0.9174129494115275
+  "cash_weight": 0.08258703573298387,
+  "gross_exposure": 0.9174129642670161
 }
